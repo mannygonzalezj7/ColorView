@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ColorView</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="popup" aria-label="ColorView popup">
+      <header class="top">
+        <img class="logo" src="./assets/colorview.svg" alt="ColorView" />
+        <p class="subtitle">Your daily helper for your vision needs</p>
+      </header>
+
+      <div class="modeGrid" role="radiogroup" aria-label="Enhancement mode">
+        <button type="button" id="mode-protanopia" class="modeTile" role="radio" aria-checked="false">
+          protanopia
+        </button>
+        <button type="button" id="mode-deuteranopia" class="modeTile" role="radio" aria-checked="false">
+          deuteranopia
+        </button>
+        <button type="button" id="mode-tritanopia" class="modeTile" role="radio" aria-checked="false">
+          tritanopia
+        </button>
+      </div>
+
+      <button type="button" id="mode-off" class="offLink" role="radio" aria-checked="true">
+        Off
+      </button>
+
+      <a
+        class="learnMore"
+        href="https://en.wikipedia.org/wiki/Dichromacy"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Learn More About Dichromatism
+      </a>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

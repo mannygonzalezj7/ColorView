@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: #000;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 16px;
+  color: #fff;
+  background: #000;
+  width: 355px;
+  overflow: hidden;
+}
+
+.popup {
+  width: 100%;
+  padding: 32px 16px;
+  border-radius: 0;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 37px;
+  overflow: hidden;
+}
+
+.top {
+  width: 271px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.logo {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  display: block;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 16px;
+  text-align: center;
+  width: 271px;
+}
+
+.modeGrid {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.modeTile {
+  width: 115px;
+  height: 115px;
+  border-radius: 20px;
+  border: 0 solid transparent;
+  background: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  color: #000;
+  text-align: center;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.modeTile:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.modeTile[aria-checked='true'] {
+  background: transparent;
+  border-width: 5px;
+  border-color: #fff;
+  color: #fff;
+  box-shadow: none;
+}
+
+.modeTile[aria-checked='true']:hover {
+  transform: translateY(-1px);
+}
+
+.modeTile:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.offLink {
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: -10px;
+  text-decoration: underline;
+}
+
+.offLink[aria-checked='true'] {
+  color: #fff;
+  text-decoration-thickness: 2px;
+}
+
+.learnMore {
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.learnMore:hover,
+.learnMore:focus-visible {
+  text-decoration: underline;
+}
